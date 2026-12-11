@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADHD, autism and AuDHD</title>
+<meta name="description" content="An interactive guide to ADHD, autism and AuDHD, split into calm tabs: compare how each shows up in children and adults, boys and men or girls and women; see why the same behavior has different reasons; learn why girls and women are diagnosed later; get practical tips through the day; and use a pick-one-thing tool that chooses a task for you with a short timer. A neurodiversity explainer and daily-life helper.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20transform%3D%22translate%280%2020%29%22%20fill%3D%22none%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M50%2030C38%2014%208%2014%208%2030C8%2046%2038%2046%2050%2030%22%20stroke%3D%22%23e8590c%22/%3E%3Cpath%20d%3D%22M50%2030C62%2014%2092%2014%2092%2030C92%2046%2062%2046%2050%2030%22%20stroke%3D%22%232f6fe0%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2230%22%20r%3D%226.8%22%20fill%3D%22%238a3fd0%22%20stroke%3D%22none%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111318);--ink:light-dark(#16181d,#eceef3);--mute:light-dark(#4c5160,#aab0be);--line:light-dark(#e3e1ea,#2a2d36);
+--adhd:light-dark(#d9480f,#ff8a47);--adhd-s:light-dark(#fff0e6,#2a180e);--aut:light-dark(#1d5fd1,#74a7ff);--aut-s:light-dark(#e9f1ff,#111d33);--aud:light-dark(#7a2fc0,#b78af2);--aud-s:light-dark(#f4ecfd,#201531);--hero:light-dark(#f4ecfd,#181225)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em}h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(26px,3.6vw,36px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--aut)}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}.mute{color:var(--mute)}.small{font-size:15px}
+button{font:inherit;color:inherit}button:focus-visible,[tabindex]:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--aud);outline-offset:3px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--bg);border:2px solid var(--ink);border-radius:999px;padding:3px;gap:3px}
+.seg button{font-weight:700;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:transparent;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn{font-weight:700;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);cursor:pointer}
+.btn.go{background:var(--aud);border-color:var(--aud);color:#fff}.btn:disabled{opacity:.4;cursor:not-allowed}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--hero)}.brand{display:flex;align-items:center;gap:clamp(14px,2.5vw,24px)}.logo{width:clamp(76px,11vw,112px);flex:none;height:auto}header .band{padding-bottom:18px}
+nav{position:sticky;top:0;z-index:5;background:var(--hero);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{max-width:1100px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;padding:10px 16px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
+</style>
+<header>
+ <div class="band"><div class="wrap">
+  <div class="brand"><svg class="logo" viewBox="0 0 100 60" role="img" aria-label="Logo: an infinity loop, orange for ADHD, blue for autism, purple where they cross for AuDHD"><g fill="none" stroke-width="9" stroke-linecap="round"><path d="M50 30C38 14 8 14 8 30C8 46 38 46 50 30" stroke="var(--adhd)"/><path d="M50 30C62 14 92 14 92 30C92 46 62 46 50 30" stroke="var(--aut)"/><circle cx="50" cy="30" r="5.6" fill="var(--aud)" stroke="none"/></g></svg><div>
+  <h1>ADHD, autism and AuDHD</h1>
+  <p class="mute" style="margin:0">One thing at a time. Pick a tab.</p></div></div>
+ </div></div>
+</header>
+<nav aria-label="Sections"><div class="in">
+ <a href="#compare">Compare</a>
+ <a href="#behavior">Same behavior</a>
+ <a href="#women">Girls and women</a>
+ <a href="#day">Through the day</a>
+ <a href="#pick">Stuck? Pick one</a>
+</div></nav>
+
+<main>
+
+<!-- COMPARE -->
+<style>
+.cg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:820px){.cg{grid-template-columns:minmax(0,1fr)}}
+svg.venn{width:100%;height:auto;display:block;max-width:520px}
+.venn .c{cursor:pointer;transition:opacity .2s}.venn .c.dim{opacity:.3}
+.venn text{pointer-events:none;font-family:inherit}
+.ctl{display:grid;gap:12px;margin-top:14px}.ctl span{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.cols{display:grid;gap:18px}.cols.all{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.cols.all{grid-template-columns:minmax(0,1fr)}}
+.card{border-radius:18px;overflow:hidden;background:var(--s)}
+.card h3{background:var(--k);color:#fff;margin:0;padding:16px 20px;font-size:24px}
+.card .b{padding:16px 20px 20px}.card ul{margin:0 0 14px;padding-left:1.1em}.card li{margin-bottom:9px}
+.card .m{border-top:2px solid var(--k);padding-top:10px;font-size:16px}.card .m b{color:var(--k)}
+</style>
+<section id="compare" class="band tab">
+ <div class="wrap cg">
+  <div>
+   <svg class="venn" viewBox="0 0 520 390" role="img" aria-label="Venn diagram: ADHD and autism overlap; the overlap is AuDHD">
+    <circle class="c" data-f="adhd" tabindex="0" role="button" aria-label="Show ADHD" cx="190" cy="195" r="150" fill="var(--adhd)" fill-opacity=".9"/>
+    <circle class="c" data-f="aut" tabindex="0" role="button" aria-label="Show autism" cx="330" cy="195" r="150" fill="var(--aut)" fill-opacity=".9"/>
+    <path class="c" data-f="aud" tabindex="0" role="button" aria-label="Show AuDHD" d="M260,62.34 A150,150 0 0 1 260,327.66 A150,150 0 0 1 260,62.34Z" fill="var(--aud)"/>
+    <text x="118" y="190" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">ADHD</text>
+    <text x="118" y="218" text-anchor="middle" fill="#fff" font-size="15">attention, activity,</text>
+    <text x="118" y="237" text-anchor="middle" fill="#fff" font-size="15">impulse control</text>
+    <text x="402" y="190" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">Autism</text>
+    <text x="402" y="218" text-anchor="middle" fill="#fff" font-size="15">social communication,</text>
+    <text x="402" y="237" text-anchor="middle" fill="#fff" font-size="15">routine, senses</text>
+    <text x="260" y="197" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">AuDHD</text>
+    <text x="260" y="221" text-anchor="middle" fill="#fff" font-size="14">both at once</text>
+   </svg>
+   <p class="small mute" style="margin-top:8px">Tap a circle. About 39% of autistic people also have ADHD (meta-analysis of 50+ studies, via the APA).</p>
+   <div class="ctl">
+    <div><span id="l-age">Age</span><div class="seg" role="group" aria-labelledby="l-age"><button data-k="age" data-v="child">Children</button><button data-k="age" data-v="adult">Adults</button></div></div>
+    <div><span id="l-sex">Group</span><div class="seg" role="group" aria-labelledby="l-sex"><button data-k="sex" data-v="m">Boys and men</button><button data-k="sex" data-v="f">Girls and women</button></div></div>
+    <div><button class="btn" id="all">Show all three side by side</button></div>
+   </div>
+  </div>
+  <div>
+   <p id="who" class="mute" style="margin-bottom:10px"></p>
+   <div class="cols" id="cols"></div>
+   <p class="small mute" style="margin-top:16px">Common patterns, not rules. Plenty of boys mask and plenty of girls are loud and busy. Trans and nonbinary people often get missed by both sets of stereotypes.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SAME BEHAVIOR -->
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.why3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.why3{grid-template-columns:minmax(0,1fr)}}
+.why3 div{background:var(--s);border-radius:16px;padding:18px 20px;font-size:18px}
+.why3 b{display:block;color:var(--k);font-size:20px;margin-bottom:4px}
+.pull{display:grid;gap:10px;margin-top:16px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center}
+.pr span{padding:12px 16px;border-radius:12px;font-weight:700}
+.pr span:first-child{background:var(--adhd-s);color:var(--adhd);text-align:right}.pr span:last-child{background:var(--aut-s);color:var(--aut)}
+.pr em{font-style:normal;color:var(--aud);font-weight:700;font-size:22px}
+@media(max-width:520px){.pr{grid-template-columns:minmax(0,1fr)}.pr span:first-child{text-align:left}.pr em{display:none}}
+</style>
+<section id="behavior" class="band tab" hidden>
+ <div class="wrap">
+  <h2>Same behavior, different reason</h2>
+  <p>From outside they can look the same. The reason underneath decides what actually helps. Pick a behavior.</p>
+  <div class="chips" id="chips"></div>
+  <div class="why3" id="why3"></div>
+  <h2 style="margin-top:44px">When it's both: a tug-of-war</h2>
+  <p>In AuDHD the traits pull against each other, and one can hide the other.</p>
+  <div class="pull" id="pull"></div>
+ </div>
+</section>
+
+<!-- WOMEN -->
+<style>
+.bar{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:10px}
+.bar i{display:block;height:36px;border-radius:6px;background:var(--k);color:#fff;font-style:normal;font-weight:700;padding:6px 10px;white-space:nowrap}
+.rs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.rs div{background:var(--aut-s);border-radius:14px;padding:18px 20px}.rs b{display:block;font-size:19px;margin-bottom:4px}
+</style>
+<section id="women" class="band tab" hidden>
+ <div class="wrap">
+  <h2>Why girls and women are diagnosed later</h2>
+  <p>Autistic women are diagnosed later than men on average, even with similar levels of autistic traits. Girls with ADHD are routinely under-referred.</p>
+  <h3 style="margin-top:22px">Autism identified per 1,000 eight-year-olds in the US, 2022</h3>
+  <div class="bar"><span>Boys</span><div><i style="width:100%;--k:var(--aut)">49.2</i></div></div>
+  <div class="bar"><span>Girls</span><div><i style="width:29%;min-width:4em;--k:var(--aud)">14.3</i></div></div>
+  <p class="small mute">Overall, 1 in 31 children. Boys were identified 3.4 times as often, and part of that gap is likely girls being missed. Source: CDC ADDM Network, 2025 report.</p>
+  <div class="rs" id="rs"></div>
+ </div>
+</section>
+
+<!-- THROUGH THE DAY -->
+<style>
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:18px 0 22px}
+@media(max-width:700px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.strip button{min-height:64px;border:0;border-radius:12px;background:var(--t);color:#fff;font-weight:700;cursor:pointer;padding:8px;line-height:1.15}
+.strip button[aria-pressed=false]{opacity:.5}
+.tip{border-radius:18px;background:var(--s);padding:22px 24px;max-width:760px}
+.tip .lead{font-size:clamp(21px,2.6vw,26px);font-weight:700;line-height:1.25;margin:4px 0 8px}
+.tip .lab{font-weight:700;color:var(--k);font-size:15px}
+.tip details{margin-top:14px;border-top:2px solid var(--k);padding-top:10px}
+.tip summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.tip ul{margin:6px 0 0;padding-left:1.1em}.tip li{margin-bottom:10px}
+</style>
+<section id="day" class="band tab" hidden>
+ <div class="wrap">
+  <h2>Through the day</h2>
+  <p>One tip to start with. More if you want them, folded away so they don't crowd you.</p>
+  <div class="seg" role="group" aria-label="Which brain"><button data-dk="adhd">ADHD</button><button data-dk="aut">Autism</button><button data-dk="aud">AuDHD</button></div>
+  <div class="strip" id="strip"></div>
+  <div class="tip" id="tip"></div>
+ </div>
+</section>
+
+<!-- PICK ONE -->
+<style>
+.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:820px){.pk{grid-template-columns:minmax(0,1fr)}}
+.list{list-style:none;padding:0;margin:0 0 12px}
+.list li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.list li span{flex:1}.list li.d span{text-decoration:line-through;color:var(--mute)}
+.list li button{min-width:44px;min-height:44px;border:0;background:transparent;font-size:22px;cursor:pointer;color:var(--mute)}
+.add{display:flex;gap:8px}.add input{flex:1;font:inherit;font-size:17px;min-height:48px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.stage{background:var(--aud);color:#fff;border-radius:22px;padding:clamp(22px,4vw,36px);min-height:340px;display:flex;flex-direction:column;justify-content:center}
+.stage .task{font-size:clamp(36px,6vw,56px);font-weight:700;line-height:1.05;margin:6px 0 12px}
+.stage p{max-width:none}.stage .step{font-size:20px;background:rgba(255,255,255,.14);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.stage .clock{font-size:clamp(44px,7vw,64px);font-weight:700;font-variant-numeric:tabular-nums;line-height:1;margin:4px 0 14px}
+.stage .row{display:flex;flex-wrap:wrap;gap:10px}
+.stage .btn{border-color:#fff;background:transparent;color:#fff}.stage .btn.w{background:#fff;color:var(--aud)}
+.stage .seg{border-color:#fff;background:transparent}.stage .seg button{color:#fff}.stage .seg button[aria-pressed=true]{background:#fff;color:var(--aud)}
+.rules{margin-top:18px;padding-left:1.1em}.rules li{margin-bottom:8px}
+.stage :focus-visible{outline-color:#fff}
+.stage .sn{display:block;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.85;margin-bottom:4px}
+.stage .lnk{align-self:flex-start;background:none;border:0;color:#fff;text-decoration:underline;font-weight:700;min-height:44px;padding:0;margin:-8px 0 8px;cursor:pointer}
+.stage .nav{margin-bottom:14px}
+.stage details{margin-top:18px;border-top:1px solid rgba(255,255,255,.35);padding-top:4px}
+.stage summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.stage dl{margin:2px 0 0}.stage dt{font-weight:700;margin-top:10px}.stage dd{margin:2px 0 0}
+#qadd{margin:8px 0 4px}#qadd button:disabled{opacity:.4;cursor:default}
+</style>
+<section id="pick" class="band tab" hidden>
+ <div class="wrap pk">
+  <div>
+   <h2>Stuck? Let the page pick</h2>
+   <p>When every choice feels wrong, the choosing is the hard part. Hand it over. You get one swap, then the pick stands, and you only owe it a few minutes. Showers, meals, getting dressed, dishes and laundry come broken into small steps, one at a time.</p>
+   <details id="ld" open><summary style="font-weight:700;min-height:44px;display:flex;align-items:center;cursor:pointer">Your list</summary>
+    <ul class="list" id="list"></ul>
+    <form class="add" id="addf"><label for="newt" class="sr" hidden>New task</label><input id="newt" placeholder="Add a task" autocomplete="off"><button class="btn" type="submit">Add</button></form>
+    <p class="small" style="margin:14px 0 0;font-weight:700">Quick add</p>
+    <div class="chips" id="qadd"></div>
+    <p class="small mute" style="margin-top:8px" id="ex">These are examples. Remove them, tap a quick add, or type your own. Your list stays in this browser.</p>
+   </details>
+   <ol class="rules small">
+    <li>Hating the pick is normal. Doing it badly still counts.</li>
+    <li>When the timer ends, you are allowed to stop.</li>
+    <li>The rest of the list is not going anywhere.</li>
+    <li>Too much today? Tap "Make it smaller." The smaller version counts as done.</li>
+   </ol>
+  </div>
+  <div class="stage" id="stage"></div>
+ </div>
+</section>
+
+</main>
+
+<style>
+footer{background:var(--hero)}footer ul{padding-left:1.1em;margin:8px 0 0}footer li{margin-bottom:6px;font-size:16px}
+footer summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+</style>
+<footer class="band">
+ <div class="wrap">
+  <p style="font-weight:700">For understanding and everyday help, not diagnosis or treatment. Only a qualified clinician can assess ADHD or autism.</p>
+  <p>Made by Soren Petersen. Corrections and suggestions welcome: <a href="mailto:Sorens.it@gmail.com">Sorens.it@gmail.com</a></p>
+  <details><summary>Sources</summary>
+  <ul>
+   <li><a href="https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm">CDC MMWR: Prevalence of autism among children aged 4 and 8, 2022</a></li>
+   <li><a href="https://psychiatry.org/news-room/apa-blogs/when-autism-and-adhd-occur-together">American Psychiatric Association: When autism and ADHD occur together</a></li>
+   <li><a href="https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know">NIMH: ADHD in adults, 4 things to know</a></li>
+   <li><a href="https://cdc.gov/adhd/about/adhd-in-adults.html">CDC: ADHD in adults</a></li>
+   <li><a href="https://psychiatry.duke.edu/frequently-asked-questions-about-girls-and-women-adhd">Duke Psychiatry: ADHD in girls and women</a></li>
+   <li><a href="https://pubmed.ncbi.nlm.nih.gov/25317366/">Quinn and Madhoo: ADHD in women and girls</a></li>
+   <li><a href="https://www.psychiatrictimes.com/view/gender-differences-in-adhd-and-their-clinical-implications">Psychiatric Times: Gender differences in ADHD</a></li>
+   <li><a href="https://pubmed.ncbi.nlm.nih.gov/38031639/">Milner et al. 2024: Does camouflaging predict age at autism diagnosis?</a></li>
+  </ul></details>
+ </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const C={adhd:{n:'ADHD',k:'--adhd',s:'--adhd-s'},aut:{n:'Autism',k:'--aut',s:'--aut-s'},aud:{n:'AuDHD',k:'--aud',s:'--aud-s'}};
+
+/* ---------- tabs ---------- */
+const TABS=['compare','behavior','women','day','pick'];
+function showTab(){const h=location.hash.slice(1),t=TABS.includes(h)?h:'compare';
+ $$('.tab').forEach(s=>s.hidden=s.id!==t);
+ $$('nav a').forEach(a=>a.getAttribute('href')==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ store.set('tab',t);}
+addEventListener('hashchange',()=>{showTab();window.scrollTo({top:0})});
+
+/* ---------- compare ---------- */
+const D={
+ adhd:{child:{
+   m:{l:['Visible hyperactivity: climbing, running, can\'t stay seated','Blurts out answers, interrupts, can\'t wait for a turn','Loses things, careless mistakes, half-finished work','Big, fast emotions and quick frustration','Usually flagged by teachers because it disrupts class'],x:'"behavior problem," defiance, immaturity'},
+   f:{l:['More often the inattentive type: daydreamy, "spacey," lost in thought','Hyperactivity shows up as talking, not moving','Messy backpack, forgotten homework, slow to get started','Works twice as hard to keep up, which can look like anxiety or perfectionism','Rarely disrupts class, so rarely gets referred'],x:'shy, lazy, "not trying," or anxiety alone'}},
+  adult:{
+   m:{l:['Hyperactivity turns inward: restlessness, always busy','Impulsive choices: spending, quitting jobs, risk-taking','Time blindness: chronic lateness, missed deadlines','Hyperfocus on interesting work, can\'t start the boring parts','Low frustration tolerance and a short fuse'],x:'unreliable, a temper problem, "just disorganized"'},
+   f:{l:['Overwhelmed by running a job and a household at once','Racing thoughts instead of a restless body','Symptoms can shift with hormones: cycle, pregnancy, perimenopause','Burnout from years of compensating and people-pleasing','Often diagnosed after treatment for anxiety or depression, or after a child\'s diagnosis'],x:'anxiety, depression, "can\'t cope"'}}},
+ aut:{child:{
+   m:{l:['Strong need for sameness; distress when plans change','Deep interests in systems: trains, numbers, maps, how things work','Repetitive movements like flapping, rocking or spinning','Plays alongside other kids more than with them','Strong reactions to noise, textures, light or food','Some have delayed or unusual speech, like repeating phrases'],x:'rude, rigid, "in his own world"'},
+   f:{l:['Copies other kids to fit in; studies social rules like a subject','Interests look typical (animals, books, a character) but go unusually deep','One close friend; group dynamics are confusing','Holds it together at school, then melts down at home','Quiet and compliant, so seen as shy or "good"'],x:'shyness, anxiety, being "sensitive"'}},
+  adult:{
+   m:{l:['Prefers clear routines and direct talk; small talk feels pointless','Deep expertise, often tied to work','Few friendships, but long-lasting ones','Drained by crowds, noise and bright lights','Can come across as blunt, aloof or inflexible'],x:'arrogant, cold, "just introverted"'},
+   f:{l:['Heavy masking at work and socially: a "social chameleon"','Exhaustion and autistic burnout after years of camouflaging','Often diagnosed in adulthood, sometimes after her child is assessed','Sensory and emotional overload, needs long recovery time alone','Earlier labels are common before the autism diagnosis'],x:'anxiety, depression, a personality disorder'}}},
+ aud:{child:{
+   m:{l:['Craves routine, then gets bored by it','Restless and rigid at once: needs to move, but his way','Interests that either switch overnight or never let go','Big meltdowns when sensory overload meets impulsivity','Often diagnosed with ADHD first; autistic traits noticed later'],x:'"just ADHD," defiance'},
+   f:{l:['Masks both: quiet in class, chaos inside','Talks nonstop about her interest, goes silent in groups','Forgets everything, yet gets upset when plans change','Stomachaches, anxiety or school refusal can be the first sign','Often gets neither diagnosis in childhood'],x:'anxiety, "dramatic," "too sensitive"'}},
+  adult:{
+   m:{l:['Needs structure but can\'t build it alone','Hyperfocus on projects, then drops them when novelty fades','Social energy swings: chatty and impulsive, then withdrawn','Overloaded by loud rooms but can\'t sit still in quiet ones','May carry only an ADHD diagnosis'],x:'inconsistent, "only ADHD"'},
+   f:{l:['Exhausted from masking two sets of traits','Many projects started, plus a need for order she can\'t keep up with','Sensory sensitivity on top of emotional intensity','Burnout cycles; often first treated for anxiety or depression','Frequently identified late, sometimes through her child\'s assessment'],x:'anxiety, a mood disorder, burnout alone'}}}
+};
+const st=Object.assign({age:'adult',sex:'m',focus:'aud',all:false},store.get('cmp',{}));
+function card(k){const c=C[k],v=D[k][st.age][st.sex];
+ return `<article class="card" style="--k:var(${c.k});--s:var(${c.s})"><h3>${c.n}</h3><div class="b"><ul>${v.l.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><div class="m"><b>Often mistaken for:</b> ${esc(v.x)}</div></div></article>`}
+function renderCmp(){
+ $('#who').textContent=(st.age==='child'?'Children':'Adults')+', '+(st.sex==='m'?(st.age==='child'?'boys':'men'):(st.age==='child'?'girls':'women'));
+ const cols=$('#cols');cols.className='cols'+(st.all?' all':'');
+ cols.innerHTML=st.all?['adhd','aud','aut'].map(card).join(''):card(st.focus);
+ $$('#compare .seg button').forEach(b=>b.setAttribute('aria-pressed',st[b.dataset.k]===b.dataset.v));
+ $$('.venn .c').forEach(c=>c.classList.toggle('dim',!st.all&&st.focus!==c.dataset.f));
+ $('#all').textContent=st.all?'Show one at a time':'Show all three side by side';
+ store.set('cmp',st);}
+$$('#compare .seg button').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.k]=b.dataset.v;renderCmp()}));
+$('#all').addEventListener('click',()=>{st.all=!st.all;renderCmp()});
+function pickC(f){st.focus=f;st.all=false;renderCmp()}
+$$('.venn .c').forEach(c=>{c.addEventListener('click',()=>pickC(c.dataset.f));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickC(c.dataset.f)}})});
+
+/* ---------- same behavior ---------- */
+const SAME=[
+ ['Homework or chores not done','Can\'t get started or loses focus; boring tasks feel physically hard','Steps unclear, the task feels pointless, or the room is overwhelming','Wants a clear plan, but can\'t hold attention long enough to follow it'],
+ ['Interrupting','Impulse: the thought will vanish if it isn\'t said now','Missed the cue for whose turn it is','Misses the cue and can\'t hold the thought'],
+ ['Moving and fidgeting','Fidgeting to stay alert and get stimulation','Stimming to self-regulate: calm, joy or overload','Both, and hard to tell apart'],
+ ['Routine','Bored by routine; chases novelty','Relies on routine; change feels unsafe','Needs routine and rebels against it'],
+ ['Friendships','Makes friends fast, can lose them through forgetting or impulsivity','Prefers a few friends; unwritten social rules are hard','Wants connection, gets drained; social battery swings'],
+ ['Deep focus','Hyperfocus on whatever is interesting right now','Long-lasting special interests, deep and detailed','Interests can be lifelong or flare and fade'],
+ ['Meltdowns','Quick emotional flare from frustration, passes fast','Overload from senses or change; needs recovery time','Faster to trigger, slower to recover'],
+ ['Senses','Seeks stimulation; under-stimulation feels painful','Often sensitive to sound, light, texture or taste','Can be sensory-avoiding and sensory-seeking at once']];
+let bi=0;
+function renderSame(){
+ $('#chips').innerHTML=SAME.map((r,i)=>`<button data-i="${i}" aria-pressed="${i===bi}">${esc(r[0])}</button>`).join('');
+ const r=SAME[bi];$('#why3').innerHTML=['adhd','aut','aud'].map((k,j)=>`<div style="--k:var(${C[k].k});--s:var(${C[k].s})"><b>${C[k].n}</b>${esc(r[j+1])}</div>`).join('');
+ $$('#chips button').forEach(b=>b.addEventListener('click',()=>{bi=+b.dataset.i;renderSame()}));}
+const PULL=[['Craves novelty','Needs sameness'],['Impulsive, says it now','Needs to think before speaking'],['Seeks stimulation','Overloaded by stimulation'],['Loses track of plans','Upset when plans change'],['Wants to be around people','Drained by people']];
+$('#pull').innerHTML=PULL.map(p=>`<div class="pr"><span>${esc(p[0])}</span><em>⟷</em><span>${esc(p[1])}</span></div>`).join('');
+
+/* ---------- women ---------- */
+const WHY=[['Quieter symptoms','Girls with ADHD more often have the inattentive type, which doesn\'t disrupt a classroom.'],['Masking','Many autistic girls and women camouflage their traits, and higher masking is linked to later diagnosis.'],['Criteria built on boys','Early research mostly studied boys, so the checklists describe what boys tend to look like.'],['"Typical" interests','An intense interest in horses or a book series reads as normal, where trains or maps raise flags.'],['The wrong label first','Anxiety, depression or burnout gets treated, and the cause underneath goes unseen.'],['Hormones','ADHD symptoms can change across the menstrual cycle, pregnancy and menopause.']];
+$('#rs').innerHTML=WHY.map(w=>`<div><b>${esc(w[0])}</b>${esc(w[1])}</div>`).join('');
+
+/* ---------- through the day ---------- */
+const DAY=[
+ {n:'Morning',t:'#e8a317',tips:{
+  adhd:['Make a launch pad by the door: keys, wallet, meds, bag. Everything that leaves the house lives there.','Label your alarms with what they are for ("meds + water"), not just a time.','Start with something that wakes your brain up: music or a podcast while you get dressed.','First task before the phone. The phone always wins if it goes first.'],
+  aut:['Same order every morning, written down or in pictures, so there is nothing to decide.','Lay out clothes that feel right the night before.','Check the day\'s plan first thing, so any change is known early instead of a surprise later.','Keep mornings low-input: soft light, low noise, a breakfast you know you like.'],
+  aud:['Same order, fresh flavor: keep the sequence fixed, but rotate the music, podcast or mug to feed the need for novelty.','Put the checklist where you\'ll see it: bathroom mirror or coffee maker.','One anchor that always comes first (coffee, meds, water). Everything else hangs off it.','Add 10 extra minutes. Transitions cost you more than people think.']}},
+ {n:'Getting things done',t:'#d9480f',tips:{
+  adhd:['Shrink the first step until it is silly: "open the laptop," "pick up one sock."','Make it interesting, urgent, new or social: race a timer, play music, call someone while you do it.','Work in short sprints: 15 minutes on, 5 off.','Write down the very next action, not the whole project.'],
+  aut:['Define "done" before you start: "dishes in the rack" or "one load folded," not "clean the kitchen."','One task at a time, with no surprise add-ons once you start.','Cut the sensory cost: headphones, gloves for dishes, a softer light.','Reach a finish point before switching; stopping mid-task costs extra energy.'],
+  aud:['Let something else decide what to do first: the "Stuck? Pick one" tab, a die, a rotation chart.','Pair the dull task with your interest: an audiobook, a podcast, a show you know by heart.','Define "done" in advance, or you will either quit early or never stop.','Body doubling: have someone nearby, on a call, or a "study with me" video running.']}},
+ {n:'Switching gears',t:'#c2255c',tips:{
+  adhd:['Use a timer you can see. Time is invisible otherwise.','Set a "landing" alarm 5 minutes before you have to switch.','Stand up and move between tasks; it resets your attention.','If you\'re hyperfocused, leave a note of where you stopped so restarting is easy.'],
+  aut:['Give yourself a heads-up before every change: a 5-minute warning.','Use a small transition ritual: same song, glass of water, step outside.','Plan quiet time after anything social or loud.','Eating the same lunch every day is a valid strategy, not a problem.'],
+  aud:['Expect switching to cost double: hard to stop hyperfocus, hard to start the next thing.','Two alarms: one to wrap up, one to stop.','After a hyperfocus session: water, food, bathroom, then decide what\'s next.','Put recovery time on the calendar after demanding blocks, like any other appointment.']}},
+ {n:'People',t:'#1d5fd1',tips:{
+  adhd:['Write down what people tell you right away: dates, names, promises.','Count to three before saying yes to anything new.','Set reminders for replies and birthdays; forgetting isn\'t the same as not caring.','Tell close people: "If I go quiet, I forgot, I didn\'t stop caring."'],
+  aut:['Script the conversations you have often: ordering, phone calls, small talk openers.','Ask for plans and instructions in writing.','Go in with an exit plan and a time limit.','Recovery afterward is maintenance, not being antisocial.'],
+  aud:['Check your social battery before you say yes.','Choose one-on-one with an activity (a walk, a game) over big groups.','Text when calls are too much; it still counts as connecting.','Leave while you\'re still enjoying it, not after you\'re empty.']}},
+ {n:'Evening and home',t:'#7a2fc0',tips:{
+  adhd:['A 10-minute reset with music, not a whole-house clean.','Baskets in each room: tossing things in counts as putting them away.','Open storage beats closed cabinets: if you can\'t see it, it doesn\'t exist.','Set up tomorrow\'s launch pad before you sit down for the night.'],
+  aut:['Same wind-down every night, in the same order.','Dim the lights and lower the noise as the evening goes on.','Look at tomorrow\'s plan so there are no surprises in the morning.','Keep comfort items close: blanket, hoodie, the show you always rewatch.'],
+  aud:['Set a "good enough" standard for chores. Done beats perfect.','One zone per evening on a rotation (Mon kitchen, Tue bathroom) so there\'s nothing to choose.','Make the shower easier on the senses: right temperature, low light, a towel you like.','Write tomorrow\'s one most important thing before bed. Just one.']}},
+ {n:'Sleep',t:'#3b3f8c',tips:{
+  adhd:['Set an alarm for starting your wind-down, not just for bedtime. Up to 70% of adults with ADHD have sleep problems (NIMH).','Charge the phone outside the bedroom.','Use an audiobook, brown noise or a boring podcast to quiet racing thoughts.','Ask your doctor about medication timing if sleep is rough.'],
+  aut:['Get the senses right: blackout curtains, the right blanket weight, bedding that feels good.','Keep the same pre-sleep steps every night.','Do a brain dump into a notebook so tomorrow stops looping.','Earplugs or steady noise if small sounds keep you up.'],
+  aud:['Brain dump plus steady noise: one for the racing mind, one for the senses.','A consistent wake-up time helps more than a strict bedtime.','Wind down with something familiar, not something new and exciting.','If sleep stays hard for weeks, talk to a doctor. It affects everything else on this page.']}}];
+const ds=Object.assign({k:'aud',i:0},store.get('day',{}));
+function renderDay(){
+ $$('#day .seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.dk===ds.k));
+ $('#strip').innerHTML=DAY.map((d,i)=>`<button data-i="${i}" style="--t:${d.t}" aria-pressed="${i===ds.i}">${esc(d.n)}</button>`).join('');
+ $$('#strip button').forEach(b=>b.addEventListener('click',()=>{ds.i=+b.dataset.i;renderDay()}));
+ const d=DAY[ds.i],t=d.tips[ds.k],c=C[ds.k];
+ $('#tip').style.cssText=`--k:var(${c.k});--s:var(${c.s})`;
+ $('#tip').innerHTML=`<div class="lab">${esc(d.n)} · ${c.n} · start here</div><p class="lead">${esc(t[0])}</p><details><summary>${t.length-1} more ideas</summary><ul>${t.slice(1).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`;
+ store.set('day',ds);}
+$$('#day .seg button').forEach(b=>b.addEventListener('click',()=>{ds.k=b.dataset.dk;renderDay()}));
+
+/* ---------- pick one ---------- */
+const EX=['Shower','Eat a meal','Get dressed','Dishes','Laundry'];
+const QUICK=['Shower','Eat a meal','Get dressed','Dishes','Laundry','Brush teeth','Tidy up'];
+/* step-by-step guides: steps shown one at a time, a smaller version, and fixes for what usually gets in the way */
+const G=[
+ {re:/dish/i,
+  steps:['Rinse five things. Just five.','Fill the sink or a bowl with hot, soapy water.','Cups and forks first. They\'re quick wins.','Then plates and bowls.','Leave the pots to soak. Soaking counts as doing them.','Dry your hands. Whatever is in the rack is done.'],
+  easy:'Wash only what you need for your next meal. Or load the dishwasher without rinsing first.',
+  snags:[['Wet food on my hands is awful','Wear dish gloves and use a long-handled brush.'],['The pile is too big to start','Do only cups, or only forks. One kind of thing is a whole task.'],['The smell gets to me','Open a window and run the hot water first. Gloves on for the drain.'],['I get bored halfway','Put on something you love listening to, or race the timer.']]},
+ {re:/laundry|washing machine|wash(ing)? (my |the )?clothes/i,
+  steps:['Carry one armful of clothes to the machine.','Put them in. Sorting is optional; cold water is fine for nearly everything.','Add detergent and press start.','Set a phone alarm called "move laundry" for when it finishes.','Move it to the dryer or a rack and start it.','Clean clothes go in a basket. Folding is a different task, and it can wait.'],
+  easy:'Wash only what you need for the next two days: underwear, socks, one outfit, a towel.',
+  snags:[['I forget it in the washer','Set the alarm the second you press start, not after.'],['Folding never happens','Skip it. A clean basket is a real closet. Hang shirts straight from the dryer if you like.'],['Sorting is too many decisions','Wash everything together on cold. Keep brand-new dark or red things apart for their first few washes.'],['Putting it away is the wall','Two baskets: clean and dirty. Live out of the clean one.']]},
+ {re:/shower|\bbath\b|bathe|wash (my )?hair/i,
+  steps:['Walk to the bathroom and turn on the water. That\'s the whole first step.','Put a towel where you can reach it from the shower.','Clothes off, step in. Just let the water hit you for a minute.','Soap the parts that matter: armpits, groin, bottom, feet.','Hair only if it needs it today. Skipping it is fine.','Rinse, water off, towel. You\'re done.'],
+  easy:'Rinse-only shower: in, soap armpits and groin, rinse, out. Three minutes counts. Or a warm washcloth at the sink.',
+  snags:[['The water never feels right','Find the setting you like once, then mark the handle with a bit of tape.'],['Getting cold afterward is the worst part','Warm the towel in the dryer first, or close the door and let the room steam up before you get out.'],['It\'s too bright or too loud','Shower with the main light off and a nightlight on. Earplugs or music help.'],['Wet hair takes forever','Leave it dry today. A shower cap makes that easy.'],['I just can\'t get myself in there','Your only job is to go start music in the bathroom. The shower comes after.']]},
+ {re:/\beat\b|\bmeal|lunch|dinner|breakfast|\bcook/i,
+  steps:['Drink some water first. Thirst and hunger feel alike.','Pick the easiest food in the house. Easiest, not healthiest.','Put it on a plate or in a bowl, even if it came from a packet.','Sit down. Phone face down, or put on a show you already know.','Eat it. Slowly is fine, and leftovers are fine.','Plate in the sink. Washing it can wait.'],
+  easy:'Snack plate: something with protein (cheese, yogurt, peanut butter, an egg), something crunchy, and something you like. That\'s a meal.',
+  snags:[['I can\'t decide what to eat','Keep a list of five safe meals on the fridge, add them here, and let the page pick.'],['Cooking is too many steps','Frozen meals, a rotisserie chicken, microwave rice and bagged salad are all real food.'],['Textures or smells are too much today','Eat a safe food you know. The same meal every day is allowed.'],['I forget to eat until I feel sick','Set a midday alarm called "eat something" and keep a snack where you sit.'],['Dirty dishes stop me','Paper plates on hard days. That\'s a tool, not a failure.']]},
+ {re:/get dressed|\bdress(ed)?\b|outfit|change clothes/i,
+  steps:['Go to where the clean clothes are. Drawer, basket or chair pile all count.','Underwear and socks first.','Something comfy for your bottom half.','Something for your top half. Same as yesterday is fine if it\'s clean.','Shoes or slippers, if they help you feel "on." Done.'],
+  easy:'Swap pajamas for different comfy clothes. Soft day clothes count as dressed.',
+  snags:[['Choosing is the hard part','Make a uniform: a few of the same shirt and pants, so there\'s nothing to pick.'],['Tags, seams or fabrics bother me','Cut out tags, try seamless socks, or wear shirts inside out. Keep the ones that feel right in one drawer.'],['The clean clothes are still in the basket','Dress from the basket. Folding is optional.'],['Mornings are too rushed','Lay tomorrow\'s clothes out tonight, or sleep in tomorrow\'s comfy outfit.']]},
+ {re:/teeth|floss/i,
+  steps:['Go to the sink and pick up your toothbrush.','Toothpaste on. A pea-sized bit is plenty.','Brush for about two minutes: one song, or 30 seconds per corner of your mouth.','Spit, rinse, done.'],
+  easy:'Thirty seconds on the front teeth, or a swish of mouthwash. Something beats nothing.',
+  snags:[['The taste or the foam is too much','Try a mild or unflavored toothpaste, and use less.'],['The brush feels awful','Try a softer brush, an electric one, or one with a smaller head.'],['I forget at night','Keep a spare brush and paste somewhere you already are at night, like the kitchen.']]},
+ {re:/tidy|declutter|clean up|clean (my|the) room/i,
+  steps:['Grab a bag for trash and a basket for everything else.','Pick up ten things off the floor. Trash in the bag, the rest in the basket.','Clear one surface: a table, a counter, a nightstand.','Carry the trash bag out of the room.','Stop. The basket can be put away another day.'],
+  easy:'Pick up any five things and put them somewhere better. That\'s the whole job.',
+  snags:[['I don\'t know where to start','Start at the door and work around the room in one direction.'],['I get distracted by what I find','Basket it. Sorting is a different task for a different day.'],['Every item needs a decision','Only three piles: trash, belongs in another room, stays here.']]}];
+const STEPS={trash:'Tie up the bag. Carrying it out is step two.',email:'Open your inbox and answer the shortest one.',bed:'Pull the blanket up. Pillows are optional.',floor:'Pick up ten things off the floor.',vacuum:'Plug the vacuum in.',groceries:'Write three things on a list.',walk:'Put your shoes on.',call:'Find the number and put it on the screen.',bills:'Open the one bill closest to you.'};
+const guide=t=>{for(const g of G)if(g.re.test(t))return g;const l=t.toLowerCase();for(const k in STEPS)if(l.includes(k))return {steps:[STEPS[k]]};return {steps:['What is the very first physical move? Do only that.']}};
+const P=Object.assign({list:EX.map(t=>({t,d:false})),mins:10},store.get('pick',{}));
+let cur=null,swaps=0,end=0,tick=null,phase='idle',si=0,easy=false;
+const save=()=>store.set('pick',{list:P.list,mins:P.mins});
+function renderList(){
+ $('#list').innerHTML=P.list.map((x,i)=>`<li class="${x.d?'d':''}"><span>${esc(x.t)}</span><button data-r="${i}" aria-label="Remove ${esc(x.t)}">×</button></li>`).join('')||'<li><span class="mute">Empty. Add something below.</span></li>';
+ $$('#list button').forEach(b=>b.addEventListener('click',()=>{const r=+b.dataset.r;P.list.splice(r,1);save();
+  if(phase!=='idle'&&cur!==null){if(r===cur){stopT();phase='idle';cur=null}else if(r<cur)cur--}
+  renderList();if(phase==='idle')renderStage()}));
+ renderQuick();
+ $('#ex').hidden=!P.list.every(x=>EX.includes(x.t));}
+function renderQuick(){
+ const have=new Set(P.list.filter(x=>!x.d).map(x=>x.t.toLowerCase()));
+ $('#qadd').innerHTML=QUICK.map(q=>{const on=have.has(q.toLowerCase());return `<button type="button" data-q="${esc(q)}" ${on?'disabled':''} aria-label="${on?esc(q)+' is already on the list':'Add '+esc(q)}">+ ${esc(q)}</button>`}).join('');
+ $$('#qadd button').forEach(b=>b.addEventListener('click',()=>{P.list.push({t:b.dataset.q,d:false});save();renderList();if(phase==='idle')renderStage()}));}
+$('#addf').addEventListener('submit',e=>{e.preventDefault();const v=$('#newt').value.trim();if(!v)return;P.list.push({t:v,d:false});$('#newt').value='';save();renderList();if(phase==='idle')renderStage()});
+const open=()=>P.list.map((x,i)=>i).filter(i=>!P.list[i].d);
+function choose(not){const o=open().filter(i=>i!==not);return o.length?o[Math.floor(Math.random()*o.length)]:null}
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function stopT(){clearInterval(tick);tick=null}
+function renderStage(){
+ const s=$('#stage');
+ if(phase==='idle'){
+  const n=open().length;
+  s.innerHTML=n?`<p style="font-size:20px;margin:0 0 6px">${n} thing${n>1?'s':''} on the list.</p><p class="task" style="font-size:clamp(30px,5vw,44px)">You don't have to choose.</p><p>Pick a time, then press the button.</p><div class="seg" role="group" aria-label="Minutes" style="margin-bottom:18px">${[5,10,15].map(m=>`<button data-m="${m}" aria-pressed="${P.mins===m}">${m} min</button>`).join('')}</div><div class="row"><button class="btn w" id="go">Pick one for me</button></div>`
+   :`<p class="task">All done.</p><p>That's the whole list. Rest counts too.</p><div class="row"><button class="btn w" id="clr">Start a fresh list</button></div>`;
+  $$('#stage [data-m]').forEach(b=>b.addEventListener('click',()=>{P.mins=+b.dataset.m;save();renderStage()}));
+  $('#go')&&$('#go').addEventListener('click',()=>{cur=choose(null);swaps=0;si=0;easy=false;phase='picked';$('#ld').open=false;renderStage()});
+  $('#clr')&&$('#clr').addEventListener('click',()=>{P.list=P.list.filter(x=>!x.d);if(!P.list.length)P.list=EX.map(t=>({t,d:false}));save();renderList();renderStage()});
+  return;}
+ const t=P.list[cur].t,canSwap=swaps<1&&open().length>1,g=guide(t),steps=easy&&g.easy?[g.easy]:g.steps;
+ if(si>=steps.length)si=0;
+ const lab=easy?'Smaller version · still counts':steps.length>1?(phase==='picked'?'First step':'Step '+(si+1)+' of '+steps.length):'First step';
+ const stepBox=`<div class="step" aria-live="polite"><span class="sn">${lab}</span>${esc(steps[phase==='picked'?0:si])}</div>`;
+ const easyBtn=g.easy?`<button class="lnk" id="easy">${easy?'Use the full steps':'Make it smaller'}</button>`:'';
+ const snags=g.snags?`<details><summary>If it's hard because…</summary><dl>${g.snags.map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join('')}</dl></details>`:'';
+ const wire=()=>{$('#easy')&&$('#easy').addEventListener('click',()=>{easy=!easy;si=0;renderStage()})};
+ if(phase==='picked'){
+  s.innerHTML=`<p style="margin:0">The page picked:</p><p class="task">${esc(t)}</p>${stepBox}${easyBtn}<div class="row"><button class="btn w" id="start">Start ${P.mins} minutes</button><button class="btn" id="swap" ${canSwap?'':'disabled'}>${canSwap?'Swap (1 left)':'No swaps left'}</button></div>${swaps>=1?'<p style="margin-top:12px">The pick stands. Not liking it is allowed. Doing it anyway is the win.</p>':''}${snags}`;
+  wire();
+  $('#start').addEventListener('click',()=>{end=Date.now()+P.mins*60000;si=0;phase='timing';renderStage()});
+  $('#swap').addEventListener('click',()=>{const n=choose(cur);if(n!==null){cur=n;swaps++;si=0;easy=false;renderStage()}});
+  return;}
+ if(phase==='timing'){
+  const nav=steps.length>1?`<div class="row nav"><button class="btn" id="back" ${si?'':'disabled'}>Back</button>${si<steps.length-1?'<button class="btn w" id="fwd">Next step</button>':'<p style="margin:12px 0 0">Last step. Tap Done when it\'s done.</p>'}</div>`:'';
+  s.innerHTML=`<p style="margin:0">Doing:</p><p class="task">${esc(t)}</p><div class="clock" id="clk" aria-live="off"></div><p id="tmsg">Just this. Nothing else exists for now.</p>${stepBox}${nav}${easyBtn}<div class="row"><button class="btn${steps.length>1?'':' w'}" id="done">Done</button><button class="btn" id="stop">Stop here</button></div>${snags}`;
+  wire();
+  $('#back')&&$('#back').addEventListener('click',()=>{if(si){si--;renderStage()}});
+  $('#fwd')&&$('#fwd').addEventListener('click',()=>{si++;renderStage()});
+  const up=()=>{const r=Math.max(0,Math.round((end-Date.now())/1000));$('#clk').textContent=fmt(r);if(!r){stopT();$('#tmsg').textContent='Time\'s up. You can stop now and it counts. Or keep going if it\'s flowing.'}};
+  stopT();up();tick=setInterval(up,1000);
+  $('#done').addEventListener('click',()=>{stopT();P.list[cur].d=true;save();renderList();phase='done';renderStage()});
+  $('#stop').addEventListener('click',()=>{stopT();phase='stopped';renderStage()});
+  return;}
+ const fin=phase==='done';
+ s.innerHTML=`<p class="task">${fin?'Done. That counts.':'You showed up. That counts.'}</p><p>${fin?esc(t)+' is crossed off.':esc(t)+' stays on the list for later.'}</p><div class="row"><button class="btn w" id="next">Pick the next one</button><button class="btn" id="rest">Enough for now</button></div>`;
+ $('#next').addEventListener('click',()=>{const n=choose(null);if(n===null){phase='idle';renderStage();return}cur=n;swaps=0;si=0;easy=false;phase='picked';renderStage()});
+ $('#rest').addEventListener('click',()=>{phase='idle';$('#ld').open=true;renderStage()});
+}
+
+showTab();renderCmp();renderSame();renderDay();renderList();renderStage();
+}
+</script>
+</body>
+</html>
